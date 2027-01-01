@@ -14,22 +14,22 @@ int main(void){
     //転置行列
     for(int i = 0;i < M;i++){
         for(int j = 0;j < M;j++){
-            B[i][j] = B[j][i];
+            B[i][j] = A[j][i];
         }
     }
     //表示 行列A
     printf("行列A\n");
     for(int i = 0;i < M;i++){
         for(int j = 0;j < M;j++){
-            printf("%d",A[i][j]);
+            printf("%2d",A[i][j]);
         }
         printf("\n");
     }
-    //表示転置行列B
+    //表示 転置行列B
     printf("転置行列B\n");
     for(int i = 0;i < M;i++){
         for(int j = 0;j < M;j++){
-            printf("%d",B[i][j]);
+            printf("%2d",B[i][j]);
         }
         printf("\n");
     }
